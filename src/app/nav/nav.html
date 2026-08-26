@@ -1,9 +1,11 @@
 <nav>
 
     <div>
-        <a href="/proyectos" routerLinkActive="Active">mis proyectos</a>
-        <a href="/sobre-mi" routerLinkActive="Active">Sobre mi</a>
-        <a href="/contactos" routerLinkActive="Active">Contacto</a>
+        <a [routerLink]="'/proyectos'" routerLinkActive="Active">mis proyectos</a>
+        <a [routerLink]="'/sobre-mi'" routerLinkActive="Active">Sobre mi</a>
+        <a [routerLink]="'/contactos'" routerLinkActive="Active">Contacto</a>
+        <a [routerLink]="'/registro'" routerLinkActive="Active">Registro</a>
+        <a [routerLink]="'/proyectos-form'" routerLinkActive="Active">Nuevo Proyecto</a>
     </div>
     
 </nav>

@@ -1,0 +1,86 @@
+<section class="proyecto-form">
+  <h2>Agregar nuevo proyecto</h2>
+
+  <form [formGroup]="proyectoForm" (ngSubmit)="guardarProyecto()">
+
+    <label for="nombre">Nombre del proyecto</label>
+    <input
+      type="text"
+      id="nombre"
+      formControlName="nombre"
+      placeholder="Ej: Mi Portfolio"
+    />
+
+    @if (nombre?.invalid && (nombre?.dirty || nombre?.touched)) {
+      @if (nombre?.hasError('required')) {
+        <div class="text danger">
+          El nombre del proyecto es obligatorio.
+        </div>
+      }
+    }
+
+
+    <label for="descripcion">Descripción</label>
+    <textarea
+      id="descripcion"
+      formControlName="descripcion"
+      placeholder="Describe brevemente el proyecto"
+    ></textarea>
+
+    @if (descripcion?.invalid && (descripcion?.dirty || descripcion?.touched)) {
+      @if (descripcion?.hasError('required')) {
+        <div class="text danger">
+          La descripción es obligatoria.
+        </div>
+      }
+    }
+
+
+    <label for="tecnologias">Tecnologías</label>
+    <input
+      type="text"
+      id="tecnologias"
+      formControlName="tecnologias"
+      placeholder="HTML, CSS, JavaScript"
+    />
+
+    @if (tecnologias?.invalid && (tecnologias?.dirty || tecnologias?.touched)) {
+      @if (tecnologias?.hasError('required')) {
+        <div class="text danger">
+          Debes indicar al menos una tecnología.
+        </div>
+      }
+    }
+
+
+    <label for="url">URL del proyecto</label>
+    <input
+      type="url"
+      id="url"
+      formControlName="url"
+      placeholder="https://github.com/Elsis131"
+    />
+
+    @if (url?.invalid && (url?.dirty || url?.touched)) {
+      @if (url?.hasError('required')) {
+        <div class="text danger">
+          La URL del proyecto es obligatoria.
+        </div>
+      }
+
+      @if (url?.hasError('pattern')) {
+        <div class="text danger">
+          Introducí una URL válida.
+        </div>
+      }
+    }
+
+
+    <div class="contenedor">
+      <button type="submit">
+        Agregar proyecto
+      </button>
+    </div>
+
+  </form>
+</section>

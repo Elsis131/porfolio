@@ -1,27 +1,38 @@
 {
-    "proyectos": [
-        {
-            "id": 1,
-            "nombre": "API",
-            "descripcion": "Es una biografía del artista JOJI, que incluye imagenes y un link de spotify al perfil del artista",
-            "tecnologias": ["HTML", "CSS", "javascript"],
-            "url": "https://github.com/Elsis131/API"
-        },
-        {
-            "id": 2,
-            "nombre": "Demo_Git",
-            "descripcion": "Conjunto de trabajos realizados en 5° año de secundaria.",
-            "tecnologias": ["HTML", "CSS", "javascript"],
-            "url": "https://github.com/Elsis131/Demo_Git"
-        },
-        {
-            "id": 3,
-            "nombre": "Proyecto_Rubros",
-            "descripcion": "Listado y administración de rubros.",
-            "tecnologias": ["HTML", "CSS", "javascript"],
-            "url": "https://github.com/Elsis131/Luciano_Palacios5-ETP"
-        }
-
-
-    ]
+  "proyectos": [
+    {
+      "id": "1",
+      "nombre": "API",
+      "descripcion": "Es una biografía del artista JOJI, que incluye imagenes y un link de spotify al perfil del artista",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "javascript"
+      ],
+      "url": "https://github.com/Elsis131/API"
+    },
+    {
+      "id": "2",
+      "nombre": "Demo_Git",
+      "descripcion": "Conjunto de trabajos realizados en 5° año de secundaria.",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "javascript"
+      ],
+      "url": "https://github.com/Elsis131/Demo_Git"
+    },
+    {
+      "id": "3",
+      "nombre": "Proyecto_Rubros",
+      "descripcion": "Listado y administración de rubros.",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "javascript"
+      ],
+      "url": "https://github.com/Elsis131/Luciano_Palacios5-ETP"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
